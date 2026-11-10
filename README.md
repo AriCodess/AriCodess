@@ -66,7 +66,7 @@ I am a recent **engineering graduate** with strong skills in **Python, C++, RAG-
 - 🔭 Building innovative full-stack and AI solutions for real-world problems
 - 🌱 Deepening my expertise in RAG systems, LLMs, and Deep Learning Technologies
 - 💡 Exploring the intersection of Computer Vision, Healthcare, and IoT
-- 🚀 Enhancing skills in Full Stack Web Development (MERN Stack)
+- 🚀 Enhancing skills in Python Full Stack Web Development (Django and FAST API)
 - 🤝 Open to collaborating on opensource projects
 
 ## 📫 Let's Connect!
